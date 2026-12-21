@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-vault.ephemeralVaultTerraformToken.EphemeralVaultTerraformToken.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-vault.ephemeralVaultTerraformToken.EphemeralVaultTerraformToken.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-vault.ephemeralVaultTerraformToken.EphemeralVaultTerraformToken.toTerraform">ToTerraform</a></code> | Adds this ephemeral resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-vault.ephemeralVaultTerraformToken.EphemeralVaultTerraformToken.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-vault.ephemeralVaultTerraformToken.EphemeralVaultTerraformToken.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-vault.ephemeralVaultTerraformToken.EphemeralVaultTerraformToken.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-vault.ephemeralVaultTerraformToken.EphemeralVaultTerraformToken.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
@@ -164,6 +165,20 @@ private object ToTerraform()
 ```
 
 Adds this ephemeral resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-vault.ephemeralVaultTerraformToken.EphemeralVaultTerraformToken.addDependsOn"></a>
+
+```csharp
+private void AddDependsOn(ITerraformDependable Dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `Dependency`<sup>Required</sup> <a name="Dependency" id="@cdktn/provider-vault.ephemeralVaultTerraformToken.EphemeralVaultTerraformToken.addDependsOn.parameter.dependency"></a>
+
+- *Type:* Io.Cdktn.ITerraformDependable
+
+---
 
 ##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-vault.ephemeralVaultTerraformToken.EphemeralVaultTerraformToken.getAnyMapAttribute"></a>
 
