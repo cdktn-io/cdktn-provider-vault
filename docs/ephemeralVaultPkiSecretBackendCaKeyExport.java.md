@@ -4,7 +4,9 @@
 
 ### EphemeralVaultPkiSecretBackendCaKeyExport <a name="EphemeralVaultPkiSecretBackendCaKeyExport" id="@cdktn/provider-vault.ephemeralVaultPkiSecretBackendCaKeyExport.EphemeralVaultPkiSecretBackendCaKeyExport"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export vault_pki_secret_backend_ca_key_export}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformEphemeralResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export | vault_pki_secret_backend_ca_key_export}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.ephemeralVaultPkiSecretBackendCaKeyExport.EphemeralVaultPkiSecretBackendCaKeyExport.Initializer"></a>
 
@@ -96,7 +98,7 @@ Must be unique amongst siblings in the same scope
 
 UUID of the CA key to export from the source mount.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#ca_key_uuid EphemeralVaultPkiSecretBackendCaKeyExport#ca_key_uuid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#ca_key_uuid | EphemeralVaultPkiSecretBackendCaKeyExport#ca_key_uuid}
 
 ---
 
@@ -106,7 +108,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Path of the source PKI secrets engine mount.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#mount EphemeralVaultPkiSecretBackendCaKeyExport#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#mount | EphemeralVaultPkiSecretBackendCaKeyExport#mount}
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 PEM-encoded public key of the destination wrapping keypair.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#public_key EphemeralVaultPkiSecretBackendCaKeyExport#public_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#public_key | EphemeralVaultPkiSecretBackendCaKeyExport#public_key}
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Terraform ID of the mount resource. Used to defer the provisioning of the ephemeral resource till the apply stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#mount_id EphemeralVaultPkiSecretBackendCaKeyExport#mount_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#mount_id | EphemeralVaultPkiSecretBackendCaKeyExport#mount_id}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#namespace EphemeralVaultPkiSecretBackendCaKeyExport#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#namespace | EphemeralVaultPkiSecretBackendCaKeyExport#namespace}
 
 ---
 
@@ -877,7 +879,7 @@ public java.lang.String getCaKeyUuid();
 
 UUID of the CA key to export from the source mount.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#ca_key_uuid EphemeralVaultPkiSecretBackendCaKeyExport#ca_key_uuid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#ca_key_uuid | EphemeralVaultPkiSecretBackendCaKeyExport#ca_key_uuid}
 
 ---
 
@@ -891,7 +893,7 @@ public java.lang.String getMount();
 
 Path of the source PKI secrets engine mount.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#mount EphemeralVaultPkiSecretBackendCaKeyExport#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#mount | EphemeralVaultPkiSecretBackendCaKeyExport#mount}
 
 ---
 
@@ -905,7 +907,7 @@ public java.lang.String getPublicKey();
 
 PEM-encoded public key of the destination wrapping keypair.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#public_key EphemeralVaultPkiSecretBackendCaKeyExport#public_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#public_key | EphemeralVaultPkiSecretBackendCaKeyExport#public_key}
 
 ---
 
@@ -919,7 +921,7 @@ public java.lang.String getMountId();
 
 Terraform ID of the mount resource. Used to defer the provisioning of the ephemeral resource till the apply stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#mount_id EphemeralVaultPkiSecretBackendCaKeyExport#mount_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#mount_id | EphemeralVaultPkiSecretBackendCaKeyExport#mount_id}
 
 ---
 
@@ -933,7 +935,7 @@ public java.lang.String getNamespace();
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#namespace EphemeralVaultPkiSecretBackendCaKeyExport#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/pki_secret_backend_ca_key_export#namespace | EphemeralVaultPkiSecretBackendCaKeyExport#namespace}
 
 ---
 

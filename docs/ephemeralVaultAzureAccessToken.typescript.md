@@ -4,7 +4,9 @@
 
 ### EphemeralVaultAzureAccessToken <a name="EphemeralVaultAzureAccessToken" id="@cdktn/provider-vault.ephemeralVaultAzureAccessToken.EphemeralVaultAzureAccessToken"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token vault_azure_access_token}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformEphemeralResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token | vault_azure_access_token}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.ephemeralVaultAzureAccessToken.EphemeralVaultAzureAccessToken.Initializer"></a>
 
@@ -843,7 +845,7 @@ public readonly mount: string;
 
 Mount path for the Azure secret engine in Vault.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token#mount EphemeralVaultAzureAccessToken#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token#mount | EphemeralVaultAzureAccessToken#mount}
 
 ---
 
@@ -857,7 +859,7 @@ public readonly role: string;
 
 Static role name to fetch an access token for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token#role EphemeralVaultAzureAccessToken#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token#role | EphemeralVaultAzureAccessToken#role}
 
 ---
 
@@ -871,7 +873,7 @@ public readonly scope: string;
 
 The Azure OAuth2 scope to request the access token for (e.g. "https://graph.microsoft.com/.default").
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token#scope EphemeralVaultAzureAccessToken#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token#scope | EphemeralVaultAzureAccessToken#scope}
 
 ---
 
@@ -885,7 +887,7 @@ public readonly maxRetries: number;
 
 Maximum number of retries when waiting for the Azure AD credential to propagate. Defaults to 4.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token#max_retries EphemeralVaultAzureAccessToken#max_retries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token#max_retries | EphemeralVaultAzureAccessToken#max_retries}
 
 ---
 
@@ -899,7 +901,7 @@ public readonly mountId: string;
 
 Terraform ID of the mount resource. Used to defer the provisioning of the ephemeral resource till the apply stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token#mount_id EphemeralVaultAzureAccessToken#mount_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token#mount_id | EphemeralVaultAzureAccessToken#mount_id}
 
 ---
 
@@ -913,7 +915,7 @@ public readonly namespace: string;
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token#namespace EphemeralVaultAzureAccessToken#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token#namespace | EphemeralVaultAzureAccessToken#namespace}
 
 ---
 
@@ -927,7 +929,7 @@ public readonly retryDelay: number;
 
 Number of seconds to wait between propagation retries. Defaults to 4.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token#retry_delay EphemeralVaultAzureAccessToken#retry_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/azure_access_token#retry_delay | EphemeralVaultAzureAccessToken#retry_delay}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### RgpPolicy <a name="RgpPolicy" id="@cdktn/provider-vault.rgpPolicy.RgpPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy vault_rgp_policy}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy | vault_rgp_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.rgpPolicy.RgpPolicy.Initializer"></a>
 
@@ -538,7 +540,7 @@ The construct id used in the generated config for the RgpPolicy to import.
 
 The id of the existing RgpPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -880,7 +882,7 @@ new RgpPolicyConfig {
 | <code><a href="#@cdktn/provider-vault.rgpPolicy.RgpPolicyConfig.property.enforcementLevel">EnforcementLevel</a></code> | <code>string</code> | Enforcement level of Sentinel policy. Can be one of: 'advisory', 'soft-mandatory' or 'hard-mandatory'. |
 | <code><a href="#@cdktn/provider-vault.rgpPolicy.RgpPolicyConfig.property.name">Name</a></code> | <code>string</code> | Name of the policy. |
 | <code><a href="#@cdktn/provider-vault.rgpPolicy.RgpPolicyConfig.property.policy">Policy</a></code> | <code>string</code> | The policy document. |
-| <code><a href="#@cdktn/provider-vault.rgpPolicy.RgpPolicyConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy#id RgpPolicy#id}. |
+| <code><a href="#@cdktn/provider-vault.rgpPolicy.RgpPolicyConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy#id \| RgpPolicy#id}. |
 | <code><a href="#@cdktn/provider-vault.rgpPolicy.RgpPolicyConfig.property.namespace">Namespace</a></code> | <code>string</code> | Target namespace. (requires Enterprise). |
 
 ---
@@ -965,7 +967,7 @@ public string EnforcementLevel { get; set; }
 
 Enforcement level of Sentinel policy. Can be one of: 'advisory', 'soft-mandatory' or 'hard-mandatory'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy#enforcement_level RgpPolicy#enforcement_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy#enforcement_level | RgpPolicy#enforcement_level}
 
 ---
 
@@ -979,7 +981,7 @@ public string Name { get; set; }
 
 Name of the policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy#name RgpPolicy#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy#name | RgpPolicy#name}
 
 ---
 
@@ -993,7 +995,7 @@ public string Policy { get; set; }
 
 The policy document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy#policy RgpPolicy#policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy#policy | RgpPolicy#policy}
 
 ---
 
@@ -1005,7 +1007,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy#id RgpPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy#id | RgpPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1022,7 +1024,7 @@ public string Namespace { get; set; }
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy#namespace RgpPolicy#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/rgp_policy#namespace | RgpPolicy#namespace}
 
 ---
 

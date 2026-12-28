@@ -4,7 +4,9 @@
 
 ### KeymgmtReplicateKey <a name="KeymgmtReplicateKey" id="@cdktn/provider-vault.keymgmtReplicateKey.KeymgmtReplicateKey"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key vault_keymgmt_replicate_key}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key | vault_keymgmt_replicate_key}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.keymgmtReplicateKey.KeymgmtReplicateKey.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 Specifies the name of the key to replicate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#key_name KeymgmtReplicateKey#key_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#key_name | KeymgmtReplicateKey#key_name}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the name of the AWS KMS provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#kms_name KeymgmtReplicateKey#kms_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#kms_name | KeymgmtReplicateKey#kms_name}
 
 ---
 
@@ -132,7 +134,7 @@ Path of the Key Management secrets engine mount.
 
 Must match the `path` of a `vault_mount` resource with `type = "keymgmt"`. Use `vault_mount.keymgmt.path` here.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#mount KeymgmtReplicateKey#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#mount | KeymgmtReplicateKey#mount}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#namespace KeymgmtReplicateKey#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#namespace | KeymgmtReplicateKey#namespace}
 
 ---
 
@@ -633,7 +635,7 @@ The construct id used in the generated config for the KeymgmtReplicateKey to imp
 
 The id of the existing KeymgmtReplicateKey that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1036,7 +1038,7 @@ public java.lang.String getKeyName();
 
 Specifies the name of the key to replicate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#key_name KeymgmtReplicateKey#key_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#key_name | KeymgmtReplicateKey#key_name}
 
 ---
 
@@ -1050,7 +1052,7 @@ public java.lang.String getKmsName();
 
 Specifies the name of the AWS KMS provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#kms_name KeymgmtReplicateKey#kms_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#kms_name | KeymgmtReplicateKey#kms_name}
 
 ---
 
@@ -1066,7 +1068,7 @@ Path of the Key Management secrets engine mount.
 
 Must match the `path` of a `vault_mount` resource with `type = "keymgmt"`. Use `vault_mount.keymgmt.path` here.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#mount KeymgmtReplicateKey#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#mount | KeymgmtReplicateKey#mount}
 
 ---
 
@@ -1080,7 +1082,7 @@ public java.lang.String getNamespace();
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#namespace KeymgmtReplicateKey#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_replicate_key#namespace | KeymgmtReplicateKey#namespace}
 
 ---
 

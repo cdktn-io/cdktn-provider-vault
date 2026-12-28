@@ -4,7 +4,9 @@
 
 ### CfAuthBackendConfig <a name="CfAuthBackendConfig" id="@cdktn/provider-vault.cfAuthBackendConfig.CfAuthBackendConfig"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config vault_cf_auth_backend_config}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config | vault_cf_auth_backend_config}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.cfAuthBackendConfig.CfAuthBackendConfig.Initializer"></a>
 
@@ -559,7 +561,7 @@ The construct id used in the generated config for the CfAuthBackendConfig to imp
 
 The id of the existing CfAuthBackendConfig that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1132,7 +1134,7 @@ CfApiAddr *string
 
 CF's full API address, used for verifying that a given `CF_INSTANCE_CERT` shows an application ID, space ID, and organization ID that presently exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#cf_api_addr CfAuthBackendConfig#cf_api_addr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#cf_api_addr | CfAuthBackendConfig#cf_api_addr}
 
 ---
 
@@ -1146,7 +1148,7 @@ CfPasswordWo *string
 
 The password for authenticating to the CF API. This attribute is write-only and is never stored in Terraform state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#cf_password_wo CfAuthBackendConfig#cf_password_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#cf_password_wo | CfAuthBackendConfig#cf_password_wo}
 
 ---
 
@@ -1160,7 +1162,7 @@ CfPasswordWoVersion *f64
 
 Version counter for 'cf_password_wo'. Increment this value to trigger an update when only the write-only password changes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#cf_password_wo_version CfAuthBackendConfig#cf_password_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#cf_password_wo_version | CfAuthBackendConfig#cf_password_wo_version}
 
 ---
 
@@ -1174,7 +1176,7 @@ CfUsername *string
 
 The username for authenticating to the CF API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#cf_username CfAuthBackendConfig#cf_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#cf_username | CfAuthBackendConfig#cf_username}
 
 ---
 
@@ -1188,7 +1190,7 @@ IdentityCaCertificates *[]*string
 
 The root CA certificate(s) to be used for verifying that the `CF_INSTANCE_CERT` presented for logging in was issued by the proper authority.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#identity_ca_certificates CfAuthBackendConfig#identity_ca_certificates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#identity_ca_certificates | CfAuthBackendConfig#identity_ca_certificates}
 
 ---
 
@@ -1202,7 +1204,7 @@ Mount *string
 
 Mount path for the CF auth engine in Vault.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#mount CfAuthBackendConfig#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#mount | CfAuthBackendConfig#mount}
 
 ---
 
@@ -1216,7 +1218,7 @@ CfApiTrustedCertificates *[]*string
 
 The certificate(s) presented by the CF API. Configures Vault to trust these certificates when making API calls.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#cf_api_trusted_certificates CfAuthBackendConfig#cf_api_trusted_certificates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#cf_api_trusted_certificates | CfAuthBackendConfig#cf_api_trusted_certificates}
 
 ---
 
@@ -1232,7 +1234,7 @@ The timeout for the CF API in seconds.
 
 Defaults to `0` (no timeout). Removing this field from config resets the value to `0` in Vault.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#cf_timeout CfAuthBackendConfig#cf_timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#cf_timeout | CfAuthBackendConfig#cf_timeout}
 
 ---
 
@@ -1248,7 +1250,7 @@ The maximum number of seconds in the future when a signature could have been cre
 
 Defaults to `60`. This field is `Computed`: if removed from config, Vault retains the previously set value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#login_max_seconds_not_after CfAuthBackendConfig#login_max_seconds_not_after}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#login_max_seconds_not_after | CfAuthBackendConfig#login_max_seconds_not_after}
 
 ---
 
@@ -1264,7 +1266,7 @@ The maximum number of seconds in the past when a signature could have been creat
 
 Defaults to `300`. This field is `Computed`: if removed from config, Vault retains the previously set value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#login_max_seconds_not_before CfAuthBackendConfig#login_max_seconds_not_before}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#login_max_seconds_not_before | CfAuthBackendConfig#login_max_seconds_not_before}
 
 ---
 
@@ -1278,7 +1280,7 @@ Namespace *string
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#namespace CfAuthBackendConfig#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/cf_auth_backend_config#namespace | CfAuthBackendConfig#namespace}
 
 ---
 

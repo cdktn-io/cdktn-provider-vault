@@ -4,7 +4,9 @@
 
 ### ConfigUiHeader <a name="ConfigUiHeader" id="@cdktn/provider-vault.configUiHeader.ConfigUiHeader"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_header vault_config_ui_header}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_header | vault_config_ui_header}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.configUiHeader.ConfigUiHeader.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the ConfigUiHeader to import.
 
 The id of the existing ConfigUiHeader that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_header#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_header#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -869,7 +871,7 @@ public readonly name: string;
 
 The name of the custom header. Cannot start with `X-Vault-`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_header#name ConfigUiHeader#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_header#name | ConfigUiHeader#name}
 
 ---
 
@@ -883,7 +885,7 @@ public readonly values: string[];
 
 Set of values for the header. At least one value is required. Duplicates are automatically ignored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_header#values ConfigUiHeader#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_header#values | ConfigUiHeader#values}
 
 ---
 

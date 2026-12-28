@@ -4,7 +4,9 @@
 
 ### AlicloudSecretBackendRole <a name="AlicloudSecretBackendRole" id="@cdktn/provider-vault.alicloudSecretBackendRole.AlicloudSecretBackendRole"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role vault_alicloud_secret_backend_role}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role | vault_alicloud_secret_backend_role}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.alicloudSecretBackendRole.AlicloudSecretBackendRole.Initializer"></a>
 
@@ -592,7 +594,7 @@ The construct id used in the generated config for the AlicloudSecretBackendRole 
 
 The id of the existing AlicloudSecretBackendRole that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1091,7 +1093,7 @@ public string Mount { get; set; }
 
 Path of the AliCloud Secret Backend the role belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#mount AlicloudSecretBackendRole#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#mount | AlicloudSecretBackendRole#mount}
 
 ---
 
@@ -1105,7 +1107,7 @@ public string Name { get; set; }
 
 Name of the role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#name AlicloudSecretBackendRole#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#name | AlicloudSecretBackendRole#name}
 
 ---
 
@@ -1119,7 +1121,7 @@ public IResolvable|AlicloudSecretBackendRoleInlinePolicies[] InlinePolicies { ge
 
 inline_policies block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#inline_policies AlicloudSecretBackendRole#inline_policies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#inline_policies | AlicloudSecretBackendRole#inline_policies}
 
 ---
 
@@ -1133,7 +1135,7 @@ public double MaxTtl { get; set; }
 
 The maximum allowed lifetime of credentials issued using this role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#max_ttl AlicloudSecretBackendRole#max_ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#max_ttl | AlicloudSecretBackendRole#max_ttl}
 
 ---
 
@@ -1147,7 +1149,7 @@ public string Namespace { get; set; }
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#namespace AlicloudSecretBackendRole#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#namespace | AlicloudSecretBackendRole#namespace}
 
 ---
 
@@ -1161,7 +1163,7 @@ public IResolvable|AlicloudSecretBackendRoleRemotePolicies[] RemotePolicies { ge
 
 remote_policies block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#remote_policies AlicloudSecretBackendRole#remote_policies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#remote_policies | AlicloudSecretBackendRole#remote_policies}
 
 ---
 
@@ -1177,7 +1179,7 @@ ARN of the RAM role to assume.
 
 If provided, inline_policies and remote_policies should be blank. The trusted principal of the role must be configured to allow assumption by the access key and secret configured in the backend.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#role_arn AlicloudSecretBackendRole#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#role_arn | AlicloudSecretBackendRole#role_arn}
 
 ---
 
@@ -1193,7 +1195,7 @@ Duration in seconds after which the issued credentials should expire.
 
 Defaults to 0, in which case the value will fallback to the system/mount defaults.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#ttl AlicloudSecretBackendRole#ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#ttl | AlicloudSecretBackendRole#ttl}
 
 ---
 
@@ -1227,7 +1229,7 @@ public string PolicyDocument { get; set; }
 
 JSON-encoded inline policy document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#policy_document AlicloudSecretBackendRole#policy_document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#policy_document | AlicloudSecretBackendRole#policy_document}
 
 ---
 
@@ -1263,7 +1265,7 @@ public string Name { get; set; }
 
 Name of the remote policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#name AlicloudSecretBackendRole#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#name | AlicloudSecretBackendRole#name}
 
 ---
 
@@ -1277,13 +1279,15 @@ public string Type { get; set; }
 
 Type of the remote policy (System or Custom).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#type AlicloudSecretBackendRole#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/alicloud_secret_backend_role#type | AlicloudSecretBackendRole#type}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AlicloudSecretBackendRoleInlinePoliciesList <a name="AlicloudSecretBackendRoleInlinePoliciesList" id="@cdktn/provider-vault.alicloudSecretBackendRole.AlicloudSecretBackendRoleInlinePoliciesList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.alicloudSecretBackendRole.AlicloudSecretBackendRoleInlinePoliciesList.Initializer"></a>
 
@@ -1444,6 +1448,8 @@ public IResolvable|AlicloudSecretBackendRoleInlinePolicies[] InternalValue { get
 
 
 ### AlicloudSecretBackendRoleInlinePoliciesOutputReference <a name="AlicloudSecretBackendRoleInlinePoliciesOutputReference" id="@cdktn/provider-vault.alicloudSecretBackendRole.AlicloudSecretBackendRoleInlinePoliciesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.alicloudSecretBackendRole.AlicloudSecretBackendRoleInlinePoliciesOutputReference.Initializer"></a>
 
@@ -1734,6 +1740,8 @@ public IResolvable|AlicloudSecretBackendRoleInlinePolicies InternalValue { get; 
 
 ### AlicloudSecretBackendRoleRemotePoliciesList <a name="AlicloudSecretBackendRoleRemotePoliciesList" id="@cdktn/provider-vault.alicloudSecretBackendRole.AlicloudSecretBackendRoleRemotePoliciesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.alicloudSecretBackendRole.AlicloudSecretBackendRoleRemotePoliciesList.Initializer"></a>
 
 ```csharp
@@ -1893,6 +1901,8 @@ public IResolvable|AlicloudSecretBackendRoleRemotePolicies[] InternalValue { get
 
 
 ### AlicloudSecretBackendRoleRemotePoliciesOutputReference <a name="AlicloudSecretBackendRoleRemotePoliciesOutputReference" id="@cdktn/provider-vault.alicloudSecretBackendRole.AlicloudSecretBackendRoleRemotePoliciesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.alicloudSecretBackendRole.AlicloudSecretBackendRoleRemotePoliciesOutputReference.Initializer"></a>
 

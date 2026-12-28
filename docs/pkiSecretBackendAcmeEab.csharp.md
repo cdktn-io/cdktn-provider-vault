@@ -4,7 +4,9 @@
 
 ### PkiSecretBackendAcmeEab <a name="PkiSecretBackendAcmeEab" id="@cdktn/provider-vault.pkiSecretBackendAcmeEab.PkiSecretBackendAcmeEab"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab vault_pki_secret_backend_acme_eab}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab | vault_pki_secret_backend_acme_eab}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.pkiSecretBackendAcmeEab.PkiSecretBackendAcmeEab.Initializer"></a>
 
@@ -552,7 +554,7 @@ The construct id used in the generated config for the PkiSecretBackendAcmeEab to
 
 The id of the existing PkiSecretBackendAcmeEab that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -947,7 +949,7 @@ new PkiSecretBackendAcmeEabConfig {
 | <code><a href="#@cdktn/provider-vault.pkiSecretBackendAcmeEab.PkiSecretBackendAcmeEabConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-vault.pkiSecretBackendAcmeEab.PkiSecretBackendAcmeEabConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-vault.pkiSecretBackendAcmeEab.PkiSecretBackendAcmeEabConfig.property.backend">Backend</a></code> | <code>string</code> | The PKI secret backend the resource belongs to. |
-| <code><a href="#@cdktn/provider-vault.pkiSecretBackendAcmeEab.PkiSecretBackendAcmeEabConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab#id PkiSecretBackendAcmeEab#id}. |
+| <code><a href="#@cdktn/provider-vault.pkiSecretBackendAcmeEab.PkiSecretBackendAcmeEabConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab#id \| PkiSecretBackendAcmeEab#id}. |
 | <code><a href="#@cdktn/provider-vault.pkiSecretBackendAcmeEab.PkiSecretBackendAcmeEabConfig.property.issuer">Issuer</a></code> | <code>string</code> | Specifies the issuer reference to use for directory path. |
 | <code><a href="#@cdktn/provider-vault.pkiSecretBackendAcmeEab.PkiSecretBackendAcmeEabConfig.property.namespace">Namespace</a></code> | <code>string</code> | Target namespace. (requires Enterprise). |
 | <code><a href="#@cdktn/provider-vault.pkiSecretBackendAcmeEab.PkiSecretBackendAcmeEabConfig.property.role">Role</a></code> | <code>string</code> | Specifies the role to use for directory path. |
@@ -1034,7 +1036,7 @@ public string Backend { get; set; }
 
 The PKI secret backend the resource belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab#backend PkiSecretBackendAcmeEab#backend}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab#backend | PkiSecretBackendAcmeEab#backend}
 
 ---
 
@@ -1046,7 +1048,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab#id PkiSecretBackendAcmeEab#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab#id | PkiSecretBackendAcmeEab#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1063,7 +1065,7 @@ public string Issuer { get; set; }
 
 Specifies the issuer reference to use for directory path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab#issuer PkiSecretBackendAcmeEab#issuer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab#issuer | PkiSecretBackendAcmeEab#issuer}
 
 ---
 
@@ -1077,7 +1079,7 @@ public string Namespace { get; set; }
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab#namespace PkiSecretBackendAcmeEab#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab#namespace | PkiSecretBackendAcmeEab#namespace}
 
 ---
 
@@ -1091,7 +1093,7 @@ public string Role { get; set; }
 
 Specifies the role to use for directory path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab#role PkiSecretBackendAcmeEab#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/pki_secret_backend_acme_eab#role | PkiSecretBackendAcmeEab#role}
 
 ---
 

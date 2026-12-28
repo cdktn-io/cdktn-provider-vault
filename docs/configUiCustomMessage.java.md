@@ -4,7 +4,9 @@
 
 ### ConfigUiCustomMessage <a name="ConfigUiCustomMessage" id="@cdktn/provider-vault.configUiCustomMessage.ConfigUiCustomMessage"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message vault_config_ui_custom_message}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message | vault_config_ui_custom_message}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.configUiCustomMessage.ConfigUiCustomMessage.Initializer"></a>
 
@@ -120,7 +122,7 @@ Must be unique amongst siblings in the same scope
 
 The base64-encoded content of the custom message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#message_base64 ConfigUiCustomMessage#message_base64}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#message_base64 | ConfigUiCustomMessage#message_base64}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The starting time of the active period of the custom message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#start_time ConfigUiCustomMessage#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#start_time | ConfigUiCustomMessage#start_time}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The title of the custom message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#title ConfigUiCustomMessage#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#title | ConfigUiCustomMessage#title}
 
 ---
 
@@ -150,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A flag indicating whether the custom message is displayed pre-login (false) or post-login (true).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#authenticated ConfigUiCustomMessage#authenticated}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#authenticated | ConfigUiCustomMessage#authenticated}
 
 ---
 
@@ -160,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ending time of the active period of the custom message. Can be omitted for non-expiring message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#end_time ConfigUiCustomMessage#end_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#end_time | ConfigUiCustomMessage#end_time}
 
 ---
 
@@ -170,7 +172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 link block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#link ConfigUiCustomMessage#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#link | ConfigUiCustomMessage#link}
 
 ---
 
@@ -180,7 +182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#namespace ConfigUiCustomMessage#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#namespace | ConfigUiCustomMessage#namespace}
 
 ---
 
@@ -190,7 +192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A map containing additional options for the custom message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#options ConfigUiCustomMessage#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#options | ConfigUiCustomMessage#options}
 
 ---
 
@@ -200,7 +202,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The display type of custom message. Allowed values are banner and modal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#type ConfigUiCustomMessage#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#type | ConfigUiCustomMessage#type}
 
 ---
 
@@ -739,7 +741,7 @@ The construct id used in the generated config for the ConfigUiCustomMessage to i
 
 The id of the existing ConfigUiCustomMessage that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1273,7 +1275,7 @@ public java.lang.String getMessageBase64();
 
 The base64-encoded content of the custom message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#message_base64 ConfigUiCustomMessage#message_base64}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#message_base64 | ConfigUiCustomMessage#message_base64}
 
 ---
 
@@ -1287,7 +1289,7 @@ public java.lang.String getStartTime();
 
 The starting time of the active period of the custom message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#start_time ConfigUiCustomMessage#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#start_time | ConfigUiCustomMessage#start_time}
 
 ---
 
@@ -1301,7 +1303,7 @@ public java.lang.String getTitle();
 
 The title of the custom message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#title ConfigUiCustomMessage#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#title | ConfigUiCustomMessage#title}
 
 ---
 
@@ -1315,7 +1317,7 @@ public java.lang.Boolean|IResolvable getAuthenticated();
 
 A flag indicating whether the custom message is displayed pre-login (false) or post-login (true).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#authenticated ConfigUiCustomMessage#authenticated}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#authenticated | ConfigUiCustomMessage#authenticated}
 
 ---
 
@@ -1329,7 +1331,7 @@ public java.lang.String getEndTime();
 
 The ending time of the active period of the custom message. Can be omitted for non-expiring message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#end_time ConfigUiCustomMessage#end_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#end_time | ConfigUiCustomMessage#end_time}
 
 ---
 
@@ -1343,7 +1345,7 @@ public ConfigUiCustomMessageLink getLink();
 
 link block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#link ConfigUiCustomMessage#link}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#link | ConfigUiCustomMessage#link}
 
 ---
 
@@ -1357,7 +1359,7 @@ public java.lang.String getNamespace();
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#namespace ConfigUiCustomMessage#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#namespace | ConfigUiCustomMessage#namespace}
 
 ---
 
@@ -1371,7 +1373,7 @@ public java.util.Map<java.lang.String, java.lang.String> getOptions();
 
 A map containing additional options for the custom message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#options ConfigUiCustomMessage#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#options | ConfigUiCustomMessage#options}
 
 ---
 
@@ -1385,7 +1387,7 @@ public java.lang.String getType();
 
 The display type of custom message. Allowed values are banner and modal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#type ConfigUiCustomMessage#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#type | ConfigUiCustomMessage#type}
 
 ---
 
@@ -1421,7 +1423,7 @@ public java.lang.String getHref();
 
 The URL of the hyperlink.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#href ConfigUiCustomMessage#href}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#href | ConfigUiCustomMessage#href}
 
 ---
 
@@ -1435,13 +1437,15 @@ public java.lang.String getTitle();
 
 The title of the hyperlink.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#title ConfigUiCustomMessage#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/config_ui_custom_message#title | ConfigUiCustomMessage#title}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ConfigUiCustomMessageLinkOutputReference <a name="ConfigUiCustomMessageLinkOutputReference" id="@cdktn/provider-vault.configUiCustomMessage.ConfigUiCustomMessageLinkOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.configUiCustomMessage.ConfigUiCustomMessageLinkOutputReference.Initializer"></a>
 

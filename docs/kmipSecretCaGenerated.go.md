@@ -4,7 +4,9 @@
 
 ### KmipSecretCaGenerated <a name="KmipSecretCaGenerated" id="@cdktn/provider-vault.kmipSecretCaGenerated.KmipSecretCaGenerated"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated vault_kmip_secret_ca_generated}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated | vault_kmip_secret_ca_generated}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.kmipSecretCaGenerated.KmipSecretCaGenerated.Initializer"></a>
 
@@ -538,7 +540,7 @@ The construct id used in the generated config for the KmipSecretCaGenerated to i
 
 The id of the existing KmipSecretCaGenerated that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1000,7 +1002,7 @@ KeyBits *f64
 
 CA key bits. Valid values depend on key_type: For rsa: 2048, 3072, 4096. For ec: 224, 256, 384, 521.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated#key_bits KmipSecretCaGenerated#key_bits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated#key_bits | KmipSecretCaGenerated#key_bits}
 
 ---
 
@@ -1014,7 +1016,7 @@ KeyType *string
 
 CA key type (rsa or ec).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated#key_type KmipSecretCaGenerated#key_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated#key_type | KmipSecretCaGenerated#key_type}
 
 ---
 
@@ -1028,7 +1030,7 @@ Name *string
 
 Name to identify the CA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated#name KmipSecretCaGenerated#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated#name | KmipSecretCaGenerated#name}
 
 ---
 
@@ -1042,7 +1044,7 @@ Path *string
 
 Path where KMIP backend is mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated#path KmipSecretCaGenerated#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated#path | KmipSecretCaGenerated#path}
 
 ---
 
@@ -1056,7 +1058,7 @@ Namespace *string
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated#namespace KmipSecretCaGenerated#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated#namespace | KmipSecretCaGenerated#namespace}
 
 ---
 
@@ -1070,7 +1072,7 @@ Ttl *f64
 
 CA TTL in seconds. Defaults to 365 days.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated#ttl KmipSecretCaGenerated#ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kmip_secret_ca_generated#ttl | KmipSecretCaGenerated#ttl}
 
 ---
 

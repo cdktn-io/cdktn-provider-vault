@@ -4,7 +4,9 @@
 
 ### EphemeralVaultKvSecretV2 <a name="EphemeralVaultKvSecretV2" id="@cdktn/provider-vault.ephemeralVaultKvSecretV2.EphemeralVaultKvSecretV2"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/kv_secret_v2 vault_kv_secret_v2}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformEphemeralResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/kv_secret_v2 | vault_kv_secret_v2}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.ephemeralVaultKvSecretV2.EphemeralVaultKvSecretV2.Initializer"></a>
 
@@ -823,7 +825,7 @@ Mount *string
 
 Mount path for the KVV2 engine in Vault.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/kv_secret_v2#mount EphemeralVaultKvSecretV2#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/kv_secret_v2#mount | EphemeralVaultKvSecretV2#mount}
 
 ---
 
@@ -837,7 +839,7 @@ Name *string
 
 Full name of the secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/kv_secret_v2#name EphemeralVaultKvSecretV2#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/kv_secret_v2#name | EphemeralVaultKvSecretV2#name}
 
 ---
 
@@ -851,7 +853,7 @@ MountId *string
 
 Terraform ID of the mount resource. Used to defer the provisioning of the ephemeral resource till the apply stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/kv_secret_v2#mount_id EphemeralVaultKvSecretV2#mount_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/kv_secret_v2#mount_id | EphemeralVaultKvSecretV2#mount_id}
 
 ---
 
@@ -865,7 +867,7 @@ Namespace *string
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/kv_secret_v2#namespace EphemeralVaultKvSecretV2#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/kv_secret_v2#namespace | EphemeralVaultKvSecretV2#namespace}
 
 ---
 
@@ -879,7 +881,7 @@ Version *f64
 
 Version of the secret to retrieve.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/kv_secret_v2#version EphemeralVaultKvSecretV2#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/ephemeral-resources/kv_secret_v2#version | EphemeralVaultKvSecretV2#version}
 
 ---
 

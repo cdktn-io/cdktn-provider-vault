@@ -4,7 +4,9 @@
 
 ### KerberosAuthBackendConfig <a name="KerberosAuthBackendConfig" id="@cdktn/provider-vault.kerberosAuthBackendConfig.KerberosAuthBackendConfig"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config vault_kerberos_auth_backend_config}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config | vault_kerberos_auth_backend_config}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.kerberosAuthBackendConfig.KerberosAuthBackendConfig.Initializer"></a>
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 Base64-encoded keytab file content (write-only). Must contain an entry matching service_account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#keytab_wo KerberosAuthBackendConfig#keytab_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#keytab_wo | KerberosAuthBackendConfig#keytab_wo}
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Version identifier for keytab updates. Increment this value to trigger a keytab update.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#keytab_wo_version KerberosAuthBackendConfig#keytab_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#keytab_wo_version | KerberosAuthBackendConfig#keytab_wo_version}
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Path where the Kerberos auth method is mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#mount KerberosAuthBackendConfig#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#mount | KerberosAuthBackendConfig#mount}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The Kerberos service account associated with the keytab entry (e.g., 'vault_svc').
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#service_account KerberosAuthBackendConfig#service_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#service_account | KerberosAuthBackendConfig#service_account}
 
 ---
 
@@ -156,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Adds group aliases during authentication. Default: false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#add_group_aliases KerberosAuthBackendConfig#add_group_aliases}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#add_group_aliases | KerberosAuthBackendConfig#add_group_aliases}
 
 ---
 
@@ -166,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#namespace KerberosAuthBackendConfig#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#namespace | KerberosAuthBackendConfig#namespace}
 
 ---
 
@@ -176,7 +178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Removes instance names from Kerberos service principal names. Default: false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#remove_instance_name KerberosAuthBackendConfig#remove_instance_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#remove_instance_name | KerberosAuthBackendConfig#remove_instance_name}
 
 ---
 
@@ -681,7 +683,7 @@ The construct id used in the generated config for the KerberosAuthBackendConfig 
 
 The id of the existing KerberosAuthBackendConfig that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1158,7 +1160,7 @@ public java.lang.String getKeytabWo();
 
 Base64-encoded keytab file content (write-only). Must contain an entry matching service_account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#keytab_wo KerberosAuthBackendConfig#keytab_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#keytab_wo | KerberosAuthBackendConfig#keytab_wo}
 
 ---
 
@@ -1172,7 +1174,7 @@ public java.lang.Number getKeytabWoVersion();
 
 Version identifier for keytab updates. Increment this value to trigger a keytab update.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#keytab_wo_version KerberosAuthBackendConfig#keytab_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#keytab_wo_version | KerberosAuthBackendConfig#keytab_wo_version}
 
 ---
 
@@ -1186,7 +1188,7 @@ public java.lang.String getMount();
 
 Path where the Kerberos auth method is mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#mount KerberosAuthBackendConfig#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#mount | KerberosAuthBackendConfig#mount}
 
 ---
 
@@ -1200,7 +1202,7 @@ public java.lang.String getServiceAccount();
 
 The Kerberos service account associated with the keytab entry (e.g., 'vault_svc').
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#service_account KerberosAuthBackendConfig#service_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#service_account | KerberosAuthBackendConfig#service_account}
 
 ---
 
@@ -1214,7 +1216,7 @@ public java.lang.Boolean|IResolvable getAddGroupAliases();
 
 Adds group aliases during authentication. Default: false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#add_group_aliases KerberosAuthBackendConfig#add_group_aliases}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#add_group_aliases | KerberosAuthBackendConfig#add_group_aliases}
 
 ---
 
@@ -1228,7 +1230,7 @@ public java.lang.String getNamespace();
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#namespace KerberosAuthBackendConfig#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#namespace | KerberosAuthBackendConfig#namespace}
 
 ---
 
@@ -1242,7 +1244,7 @@ public java.lang.Boolean|IResolvable getRemoveInstanceName();
 
 Removes instance names from Kerberos service principal names. Default: false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#remove_instance_name KerberosAuthBackendConfig#remove_instance_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_config#remove_instance_name | KerberosAuthBackendConfig#remove_instance_name}
 
 ---
 

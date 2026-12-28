@@ -4,7 +4,9 @@
 
 ### SpiffeSecretBackendConfig <a name="SpiffeSecretBackendConfig" id="@cdktn/provider-vault.spiffeSecretBackendConfig.SpiffeSecretBackendConfig"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config vault_spiffe_secret_backend_config}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config | vault_spiffe_secret_backend_config}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.spiffeSecretBackendConfig.SpiffeSecretBackendConfig.Initializer"></a>
 
@@ -566,7 +568,7 @@ The construct id used in the generated config for the SpiffeSecretBackendConfig 
 
 The id of the existing SpiffeSecretBackendConfig that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1065,7 +1067,7 @@ Mount *string
 
 Mount path for the SPIFFE secrets engine in Vault.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#mount SpiffeSecretBackendConfig#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#mount | SpiffeSecretBackendConfig#mount}
 
 ---
 
@@ -1079,7 +1081,7 @@ TrustDomain *string
 
 The SPIFFE trust domain for this backend.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#trust_domain SpiffeSecretBackendConfig#trust_domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#trust_domain | SpiffeSecretBackendConfig#trust_domain}
 
 ---
 
@@ -1093,7 +1095,7 @@ BundleRefreshHint *string
 
 Refresh hint to use in trust bundles.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#bundle_refresh_hint SpiffeSecretBackendConfig#bundle_refresh_hint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#bundle_refresh_hint | SpiffeSecretBackendConfig#bundle_refresh_hint}
 
 ---
 
@@ -1107,7 +1109,7 @@ JwtIssuerUrl *string
 
 Base URL to use for JWT iss claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#jwt_issuer_url SpiffeSecretBackendConfig#jwt_issuer_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#jwt_issuer_url | SpiffeSecretBackendConfig#jwt_issuer_url}
 
 ---
 
@@ -1121,7 +1123,7 @@ JwtOidcCompatibilityMode interface{}
 
 If true, SPIFFE IDs in JWT SVIDs must not exceed 255 bytes, the limit for the sub claim in OIDC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#jwt_oidc_compatibility_mode SpiffeSecretBackendConfig#jwt_oidc_compatibility_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#jwt_oidc_compatibility_mode | SpiffeSecretBackendConfig#jwt_oidc_compatibility_mode}
 
 ---
 
@@ -1135,7 +1137,7 @@ JwtSigningAlgorithm *string
 
 Signing algorithm to use for JWTs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#jwt_signing_algorithm SpiffeSecretBackendConfig#jwt_signing_algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#jwt_signing_algorithm | SpiffeSecretBackendConfig#jwt_signing_algorithm}
 
 ---
 
@@ -1149,7 +1151,7 @@ KeyLifetime *string
 
 How long a signing key will live for once it starts being used to sign.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#key_lifetime SpiffeSecretBackendConfig#key_lifetime}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#key_lifetime | SpiffeSecretBackendConfig#key_lifetime}
 
 ---
 
@@ -1163,7 +1165,7 @@ Namespace *string
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#namespace SpiffeSecretBackendConfig#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/spiffe_secret_backend_config#namespace | SpiffeSecretBackendConfig#namespace}
 
 ---
 

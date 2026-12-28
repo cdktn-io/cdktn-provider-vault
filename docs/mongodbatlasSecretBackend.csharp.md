@@ -4,7 +4,9 @@
 
 ### MongodbatlasSecretBackend <a name="MongodbatlasSecretBackend" id="@cdktn/provider-vault.mongodbatlasSecretBackend.MongodbatlasSecretBackend"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend vault_mongodbatlas_secret_backend}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend | vault_mongodbatlas_secret_backend}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.mongodbatlasSecretBackend.MongodbatlasSecretBackend.Initializer"></a>
 
@@ -559,7 +561,7 @@ The construct id used in the generated config for the MongodbatlasSecretBackend 
 
 The id of the existing MongodbatlasSecretBackend that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -959,7 +961,7 @@ new MongodbatlasSecretBackendConfig {
 | <code><a href="#@cdktn/provider-vault.mongodbatlasSecretBackend.MongodbatlasSecretBackendConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-vault.mongodbatlasSecretBackend.MongodbatlasSecretBackendConfig.property.mount">Mount</a></code> | <code>string</code> | Path where MongoDB Atlas secret backend is mounted. |
 | <code><a href="#@cdktn/provider-vault.mongodbatlasSecretBackend.MongodbatlasSecretBackendConfig.property.publicKey">PublicKey</a></code> | <code>string</code> | The Public Programmatic API Key used to authenticate with the MongoDB Atlas API. |
-| <code><a href="#@cdktn/provider-vault.mongodbatlasSecretBackend.MongodbatlasSecretBackendConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#id MongodbatlasSecretBackend#id}. |
+| <code><a href="#@cdktn/provider-vault.mongodbatlasSecretBackend.MongodbatlasSecretBackendConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#id \| MongodbatlasSecretBackend#id}. |
 | <code><a href="#@cdktn/provider-vault.mongodbatlasSecretBackend.MongodbatlasSecretBackendConfig.property.namespace">Namespace</a></code> | <code>string</code> | Target namespace. (requires Enterprise). |
 | <code><a href="#@cdktn/provider-vault.mongodbatlasSecretBackend.MongodbatlasSecretBackendConfig.property.privateKey">PrivateKey</a></code> | <code>string</code> | The Private Programmatic API Key used to connect with MongoDB Atlas API. |
 | <code><a href="#@cdktn/provider-vault.mongodbatlasSecretBackend.MongodbatlasSecretBackendConfig.property.privateKeyWo">PrivateKeyWo</a></code> | <code>string</code> | The Private Programmatic API Key used to connect with MongoDB Atlas API. |
@@ -1047,7 +1049,7 @@ public string Mount { get; set; }
 
 Path where MongoDB Atlas secret backend is mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#mount MongodbatlasSecretBackend#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#mount | MongodbatlasSecretBackend#mount}
 
 ---
 
@@ -1061,7 +1063,7 @@ public string PublicKey { get; set; }
 
 The Public Programmatic API Key used to authenticate with the MongoDB Atlas API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#public_key MongodbatlasSecretBackend#public_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#public_key | MongodbatlasSecretBackend#public_key}
 
 ---
 
@@ -1073,7 +1075,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#id MongodbatlasSecretBackend#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#id | MongodbatlasSecretBackend#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1090,7 +1092,7 @@ public string Namespace { get; set; }
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#namespace MongodbatlasSecretBackend#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#namespace | MongodbatlasSecretBackend#namespace}
 
 ---
 
@@ -1104,7 +1106,7 @@ public string PrivateKey { get; set; }
 
 The Private Programmatic API Key used to connect with MongoDB Atlas API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#private_key MongodbatlasSecretBackend#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#private_key | MongodbatlasSecretBackend#private_key}
 
 ---
 
@@ -1120,7 +1122,7 @@ The Private Programmatic API Key used to connect with MongoDB Atlas API.
 
 This is a write-only field that is not stored in state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#private_key_wo MongodbatlasSecretBackend#private_key_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#private_key_wo | MongodbatlasSecretBackend#private_key_wo}
 
 ---
 
@@ -1134,7 +1136,7 @@ public double PrivateKeyWoVersion { get; set; }
 
 Incrementing version counter for the private_key_wo field. Increment to force an update to the private key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#private_key_wo_version MongodbatlasSecretBackend#private_key_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mongodbatlas_secret_backend#private_key_wo_version | MongodbatlasSecretBackend#private_key_wo_version}
 
 ---
 
