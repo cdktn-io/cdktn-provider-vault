@@ -4,7 +4,9 @@
 
 ### TransformTransformationMasking <a name="TransformTransformationMasking" id="@cdktn/provider-vault.transformTransformationMasking.TransformTransformationMasking"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking vault_transform_transformation_masking}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking | vault_transform_transformation_masking}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.transformTransformationMasking.TransformTransformationMasking.Initializer"></a>
 
@@ -545,7 +547,7 @@ The construct id used in the generated config for the TransformTransformationMas
 
 The id of the existing TransformTransformationMasking that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -996,7 +998,7 @@ Mount *string
 
 Path where the Transform secret backend is mounted. Changing this field replaces this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking#mount TransformTransformationMasking#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking#mount | TransformTransformationMasking#mount}
 
 ---
 
@@ -1010,7 +1012,7 @@ Name *string
 
 Name of the transformation to create. Changing this field replaces this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking#name TransformTransformationMasking#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking#name | TransformTransformationMasking#name}
 
 ---
 
@@ -1024,7 +1026,7 @@ Template *string
 
 Specifies the template name to use for matching value on encode and decode operations when using this transformation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking#template TransformTransformationMasking#template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking#template | TransformTransformationMasking#template}
 
 ---
 
@@ -1038,7 +1040,7 @@ AllowedRoles *[]*string
 
 The list of roles allowed to perform this transformation. Defaults to an empty list when not set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking#allowed_roles TransformTransformationMasking#allowed_roles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking#allowed_roles | TransformTransformationMasking#allowed_roles}
 
 ---
 
@@ -1052,7 +1054,7 @@ MaskingCharacter *string
 
 Specifies the single character to use for masking. Defaults to `*` when not set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking#masking_character TransformTransformationMasking#masking_character}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking#masking_character | TransformTransformationMasking#masking_character}
 
 ---
 
@@ -1066,7 +1068,7 @@ Namespace *string
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking#namespace TransformTransformationMasking#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/transform_transformation_masking#namespace | TransformTransformationMasking#namespace}
 
 ---
 

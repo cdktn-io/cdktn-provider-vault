@@ -4,7 +4,9 @@
 
 ### Audit <a name="Audit" id="@cdktn/provider-vault.audit.Audit"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit vault_audit}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit | vault_audit}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.audit.Audit.Initializer"></a>
 
@@ -559,7 +561,7 @@ The construct id used in the generated config for the Audit to import.
 
 The id of the existing Audit that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -947,7 +949,7 @@ new AuditConfig {
 | <code><a href="#@cdktn/provider-vault.audit.AuditConfig.property.options">Options</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Configuration options to pass to the audit device itself. |
 | <code><a href="#@cdktn/provider-vault.audit.AuditConfig.property.type">Type</a></code> | <code>string</code> | Type of the audit device, such as 'file'. |
 | <code><a href="#@cdktn/provider-vault.audit.AuditConfig.property.description">Description</a></code> | <code>string</code> | Human-friendly description of the audit device. |
-| <code><a href="#@cdktn/provider-vault.audit.AuditConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#id Audit#id}. |
+| <code><a href="#@cdktn/provider-vault.audit.AuditConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#id \| Audit#id}. |
 | <code><a href="#@cdktn/provider-vault.audit.AuditConfig.property.local">Local</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Specifies if the audit device is a local only. |
 | <code><a href="#@cdktn/provider-vault.audit.AuditConfig.property.namespace">Namespace</a></code> | <code>string</code> | Target namespace. (requires Enterprise). |
 | <code><a href="#@cdktn/provider-vault.audit.AuditConfig.property.path">Path</a></code> | <code>string</code> | Path in which to enable the audit device. |
@@ -1034,7 +1036,7 @@ public System.Collections.Generic.IDictionary<string, string> Options { get; set
 
 Configuration options to pass to the audit device itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#options Audit#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#options | Audit#options}
 
 ---
 
@@ -1048,7 +1050,7 @@ public string Type { get; set; }
 
 Type of the audit device, such as 'file'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#type Audit#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#type | Audit#type}
 
 ---
 
@@ -1062,7 +1064,7 @@ public string Description { get; set; }
 
 Human-friendly description of the audit device.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#description Audit#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#description | Audit#description}
 
 ---
 
@@ -1074,7 +1076,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#id Audit#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#id | Audit#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1093,7 +1095,7 @@ Specifies if the audit device is a local only.
 
 Local audit devices are not replicated nor (if a secondary) removed by replication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#local Audit#local}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#local | Audit#local}
 
 ---
 
@@ -1107,7 +1109,7 @@ public string Namespace { get; set; }
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#namespace Audit#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#namespace | Audit#namespace}
 
 ---
 
@@ -1121,7 +1123,7 @@ public string Path { get; set; }
 
 Path in which to enable the audit device.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#path Audit#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/audit#path | Audit#path}
 
 ---
 

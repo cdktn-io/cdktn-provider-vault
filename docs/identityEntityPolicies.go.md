@@ -4,7 +4,9 @@
 
 ### IdentityEntityPolicies <a name="IdentityEntityPolicies" id="@cdktn/provider-vault.identityEntityPolicies.IdentityEntityPolicies"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies vault_identity_entity_policies}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies | vault_identity_entity_policies}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.identityEntityPolicies.IdentityEntityPolicies.Initializer"></a>
 
@@ -545,7 +547,7 @@ The construct id used in the generated config for the IdentityEntityPolicies to 
 
 The id of the existing IdentityEntityPolicies that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -898,7 +900,7 @@ import "github.com/cdktn-io/cdktn-provider-vault-go/vault/v19/identityentitypoli
 | <code><a href="#@cdktn/provider-vault.identityEntityPolicies.IdentityEntityPoliciesConfig.property.entityId">EntityId</a></code> | <code>*string</code> | ID of the entity. |
 | <code><a href="#@cdktn/provider-vault.identityEntityPolicies.IdentityEntityPoliciesConfig.property.policies">Policies</a></code> | <code>*[]*string</code> | Policies to be tied to the entity. |
 | <code><a href="#@cdktn/provider-vault.identityEntityPolicies.IdentityEntityPoliciesConfig.property.exclusive">Exclusive</a></code> | <code>interface{}</code> | Should the resource manage policies exclusively. |
-| <code><a href="#@cdktn/provider-vault.identityEntityPolicies.IdentityEntityPoliciesConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies#id IdentityEntityPolicies#id}. |
+| <code><a href="#@cdktn/provider-vault.identityEntityPolicies.IdentityEntityPoliciesConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies#id \| IdentityEntityPolicies#id}. |
 | <code><a href="#@cdktn/provider-vault.identityEntityPolicies.IdentityEntityPoliciesConfig.property.namespace">Namespace</a></code> | <code>*string</code> | Target namespace. (requires Enterprise). |
 
 ---
@@ -983,7 +985,7 @@ EntityId *string
 
 ID of the entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies#entity_id IdentityEntityPolicies#entity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies#entity_id | IdentityEntityPolicies#entity_id}
 
 ---
 
@@ -997,7 +999,7 @@ Policies *[]*string
 
 Policies to be tied to the entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies#policies IdentityEntityPolicies#policies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies#policies | IdentityEntityPolicies#policies}
 
 ---
 
@@ -1011,7 +1013,7 @@ Exclusive interface{}
 
 Should the resource manage policies exclusively.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies#exclusive IdentityEntityPolicies#exclusive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies#exclusive | IdentityEntityPolicies#exclusive}
 
 ---
 
@@ -1023,7 +1025,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies#id IdentityEntityPolicies#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies#id | IdentityEntityPolicies#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1040,7 +1042,7 @@ Namespace *string
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies#namespace IdentityEntityPolicies#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_entity_policies#namespace | IdentityEntityPolicies#namespace}
 
 ---
 

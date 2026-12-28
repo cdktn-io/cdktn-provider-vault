@@ -4,7 +4,9 @@
 
 ### DataVaultIdentityEntity <a name="DataVaultIdentityEntity" id="@cdktn/provider-vault.dataVaultIdentityEntity.DataVaultIdentityEntity"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity vault_identity_entity}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity | vault_identity_entity}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.dataVaultIdentityEntity.DataVaultIdentityEntity.Initializer"></a>
 
@@ -471,7 +473,7 @@ The construct id used in the generated config for the DataVaultIdentityEntity to
 
 The id of the existing DataVaultIdentityEntity that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -967,7 +969,7 @@ const dataVaultIdentityEntityConfig: dataVaultIdentityEntity.DataVaultIdentityEn
 | <code><a href="#@cdktn/provider-vault.dataVaultIdentityEntity.DataVaultIdentityEntityConfig.property.aliasName">aliasName</a></code> | <code>string</code> | Name of the alias. This should be supplied in conjunction with `alias_mount_accessor`. |
 | <code><a href="#@cdktn/provider-vault.dataVaultIdentityEntity.DataVaultIdentityEntityConfig.property.entityId">entityId</a></code> | <code>string</code> | ID of the entity. |
 | <code><a href="#@cdktn/provider-vault.dataVaultIdentityEntity.DataVaultIdentityEntityConfig.property.entityName">entityName</a></code> | <code>string</code> | Name of the entity. |
-| <code><a href="#@cdktn/provider-vault.dataVaultIdentityEntity.DataVaultIdentityEntityConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#id DataVaultIdentityEntity#id}. |
+| <code><a href="#@cdktn/provider-vault.dataVaultIdentityEntity.DataVaultIdentityEntityConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#id \| DataVaultIdentityEntity#id}. |
 | <code><a href="#@cdktn/provider-vault.dataVaultIdentityEntity.DataVaultIdentityEntityConfig.property.namespace">namespace</a></code> | <code>string</code> | Target namespace. (requires Enterprise). |
 
 ---
@@ -1052,7 +1054,7 @@ public readonly aliasId: string;
 
 ID of the alias.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#alias_id DataVaultIdentityEntity#alias_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#alias_id | DataVaultIdentityEntity#alias_id}
 
 ---
 
@@ -1066,7 +1068,7 @@ public readonly aliasMountAccessor: string;
 
 Accessor of the mount to which the alias belongs to. This should be supplied in conjunction with `alias_name`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#alias_mount_accessor DataVaultIdentityEntity#alias_mount_accessor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#alias_mount_accessor | DataVaultIdentityEntity#alias_mount_accessor}
 
 ---
 
@@ -1080,7 +1082,7 @@ public readonly aliasName: string;
 
 Name of the alias. This should be supplied in conjunction with `alias_mount_accessor`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#alias_name DataVaultIdentityEntity#alias_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#alias_name | DataVaultIdentityEntity#alias_name}
 
 ---
 
@@ -1094,7 +1096,7 @@ public readonly entityId: string;
 
 ID of the entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#entity_id DataVaultIdentityEntity#entity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#entity_id | DataVaultIdentityEntity#entity_id}
 
 ---
 
@@ -1108,7 +1110,7 @@ public readonly entityName: string;
 
 Name of the entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#entity_name DataVaultIdentityEntity#entity_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#entity_name | DataVaultIdentityEntity#entity_name}
 
 ---
 
@@ -1120,7 +1122,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#id DataVaultIdentityEntity#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#id | DataVaultIdentityEntity#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1137,13 +1139,15 @@ public readonly namespace: string;
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#namespace DataVaultIdentityEntity#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/identity_entity#namespace | DataVaultIdentityEntity#namespace}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataVaultIdentityEntityAliasesList <a name="DataVaultIdentityEntityAliasesList" id="@cdktn/provider-vault.dataVaultIdentityEntity.DataVaultIdentityEntityAliasesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.dataVaultIdentityEntity.DataVaultIdentityEntityAliasesList.Initializer"></a>
 
@@ -1293,6 +1297,8 @@ public readonly fqn: string;
 
 
 ### DataVaultIdentityEntityAliasesOutputReference <a name="DataVaultIdentityEntityAliasesOutputReference" id="@cdktn/provider-vault.dataVaultIdentityEntity.DataVaultIdentityEntityAliasesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.dataVaultIdentityEntity.DataVaultIdentityEntityAliasesOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataVaultSshSecretBackendSign <a name="DataVaultSshSecretBackendSign" id="@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSign"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign vault_ssh_secret_backend_sign}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign | vault_ssh_secret_backend_sign}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSign.Initializer"></a>
 
@@ -50,7 +52,7 @@ DataVaultSshSecretBackendSign.Builder.create(Construct scope, java.lang.String i
 | <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSign.Initializer.parameter.certType">certType</a></code> | <code>java.lang.String</code> | Specifies the type of certificate to be created; either "user" or "host". |
 | <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSign.Initializer.parameter.criticalOptions">criticalOptions</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | Specifies a map of the critical options that the certificate should be signed for. Defaults to none. |
 | <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSign.Initializer.parameter.extensions">extensions</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | Specifies a map of the extensions that the certificate should be signed for. Defaults to none. |
-| <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSign.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#id DataVaultSshSecretBackendSign#id}. |
+| <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSign.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#id \| DataVaultSshSecretBackendSign#id}. |
 | <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSign.Initializer.parameter.keyId">keyId</a></code> | <code>java.lang.String</code> | Specifies the key id that the created certificate should have. |
 | <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSign.Initializer.parameter.namespace">namespace</a></code> | <code>java.lang.String</code> | Target namespace. (requires Enterprise). |
 | <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSign.Initializer.parameter.ttl">ttl</a></code> | <code>java.lang.String</code> | Specifies the Requested Time To Live. |
@@ -124,7 +126,7 @@ Must be unique amongst siblings in the same scope
 
 Specifies the name of the role to sign.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#name DataVaultSshSecretBackendSign#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#name | DataVaultSshSecretBackendSign#name}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Full path where SSH backend is mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#path DataVaultSshSecretBackendSign#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#path | DataVaultSshSecretBackendSign#path}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the SSH public key that should be signed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#public_key DataVaultSshSecretBackendSign#public_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#public_key | DataVaultSshSecretBackendSign#public_key}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the type of certificate to be created; either "user" or "host".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#cert_type DataVaultSshSecretBackendSign#cert_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#cert_type | DataVaultSshSecretBackendSign#cert_type}
 
 ---
 
@@ -164,7 +166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies a map of the critical options that the certificate should be signed for. Defaults to none.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#critical_options DataVaultSshSecretBackendSign#critical_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#critical_options | DataVaultSshSecretBackendSign#critical_options}
 
 ---
 
@@ -174,7 +176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies a map of the extensions that the certificate should be signed for. Defaults to none.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#extensions DataVaultSshSecretBackendSign#extensions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#extensions | DataVaultSshSecretBackendSign#extensions}
 
 ---
 
@@ -182,7 +184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#id DataVaultSshSecretBackendSign#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#id | DataVaultSshSecretBackendSign#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -197,7 +199,7 @@ Specifies the key id that the created certificate should have.
 
 If not specified, the display name of the token will be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#key_id DataVaultSshSecretBackendSign#key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#key_id | DataVaultSshSecretBackendSign#key_id}
 
 ---
 
@@ -207,7 +209,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#namespace DataVaultSshSecretBackendSign#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#namespace | DataVaultSshSecretBackendSign#namespace}
 
 ---
 
@@ -219,7 +221,7 @@ Specifies the Requested Time To Live.
 
 Cannot be greater than the role's max_ttl value. If not provided, the role's ttl value will be used. Note that the role values default to system values if not explicitly set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#ttl DataVaultSshSecretBackendSign#ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#ttl | DataVaultSshSecretBackendSign#ttl}
 
 ---
 
@@ -231,7 +233,7 @@ Specifies valid principals, either usernames or hostnames, that the certificate 
 
 Required unless the role has specified allow_empty_principals or a value has been set for either the default_user or default_user_template role parameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#valid_principals DataVaultSshSecretBackendSign#valid_principals}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#valid_principals | DataVaultSshSecretBackendSign#valid_principals}
 
 ---
 
@@ -667,7 +669,7 @@ The construct id used in the generated config for the DataVaultSshSecretBackendS
 
 The id of the existing DataVaultSshSecretBackendSign that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1150,7 +1152,7 @@ DataVaultSshSecretBackendSignConfig.builder()
 | <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSignConfig.property.certType">certType</a></code> | <code>java.lang.String</code> | Specifies the type of certificate to be created; either "user" or "host". |
 | <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSignConfig.property.criticalOptions">criticalOptions</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | Specifies a map of the critical options that the certificate should be signed for. Defaults to none. |
 | <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSignConfig.property.extensions">extensions</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | Specifies a map of the extensions that the certificate should be signed for. Defaults to none. |
-| <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSignConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#id DataVaultSshSecretBackendSign#id}. |
+| <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSignConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#id \| DataVaultSshSecretBackendSign#id}. |
 | <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSignConfig.property.keyId">keyId</a></code> | <code>java.lang.String</code> | Specifies the key id that the created certificate should have. |
 | <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSignConfig.property.namespace">namespace</a></code> | <code>java.lang.String</code> | Target namespace. (requires Enterprise). |
 | <code><a href="#@cdktn/provider-vault.dataVaultSshSecretBackendSign.DataVaultSshSecretBackendSignConfig.property.ttl">ttl</a></code> | <code>java.lang.String</code> | Specifies the Requested Time To Live. |
@@ -1238,7 +1240,7 @@ public java.lang.String getName();
 
 Specifies the name of the role to sign.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#name DataVaultSshSecretBackendSign#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#name | DataVaultSshSecretBackendSign#name}
 
 ---
 
@@ -1252,7 +1254,7 @@ public java.lang.String getPath();
 
 Full path where SSH backend is mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#path DataVaultSshSecretBackendSign#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#path | DataVaultSshSecretBackendSign#path}
 
 ---
 
@@ -1266,7 +1268,7 @@ public java.lang.String getPublicKey();
 
 Specifies the SSH public key that should be signed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#public_key DataVaultSshSecretBackendSign#public_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#public_key | DataVaultSshSecretBackendSign#public_key}
 
 ---
 
@@ -1280,7 +1282,7 @@ public java.lang.String getCertType();
 
 Specifies the type of certificate to be created; either "user" or "host".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#cert_type DataVaultSshSecretBackendSign#cert_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#cert_type | DataVaultSshSecretBackendSign#cert_type}
 
 ---
 
@@ -1294,7 +1296,7 @@ public java.util.Map<java.lang.String, java.lang.String> getCriticalOptions();
 
 Specifies a map of the critical options that the certificate should be signed for. Defaults to none.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#critical_options DataVaultSshSecretBackendSign#critical_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#critical_options | DataVaultSshSecretBackendSign#critical_options}
 
 ---
 
@@ -1308,7 +1310,7 @@ public java.util.Map<java.lang.String, java.lang.String> getExtensions();
 
 Specifies a map of the extensions that the certificate should be signed for. Defaults to none.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#extensions DataVaultSshSecretBackendSign#extensions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#extensions | DataVaultSshSecretBackendSign#extensions}
 
 ---
 
@@ -1320,7 +1322,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#id DataVaultSshSecretBackendSign#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#id | DataVaultSshSecretBackendSign#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1339,7 +1341,7 @@ Specifies the key id that the created certificate should have.
 
 If not specified, the display name of the token will be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#key_id DataVaultSshSecretBackendSign#key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#key_id | DataVaultSshSecretBackendSign#key_id}
 
 ---
 
@@ -1353,7 +1355,7 @@ public java.lang.String getNamespace();
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#namespace DataVaultSshSecretBackendSign#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#namespace | DataVaultSshSecretBackendSign#namespace}
 
 ---
 
@@ -1369,7 +1371,7 @@ Specifies the Requested Time To Live.
 
 Cannot be greater than the role's max_ttl value. If not provided, the role's ttl value will be used. Note that the role values default to system values if not explicitly set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#ttl DataVaultSshSecretBackendSign#ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#ttl | DataVaultSshSecretBackendSign#ttl}
 
 ---
 
@@ -1385,7 +1387,7 @@ Specifies valid principals, either usernames or hostnames, that the certificate 
 
 Required unless the role has specified allow_empty_principals or a value has been set for either the default_user or default_user_template role parameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#valid_principals DataVaultSshSecretBackendSign#valid_principals}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/ssh_secret_backend_sign#valid_principals | DataVaultSshSecretBackendSign#valid_principals}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### IdentityOidcRole <a name="IdentityOidcRole" id="@cdktn/provider-vault.identityOidcRole.IdentityOidcRole"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role vault_identity_oidc_role}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role | vault_identity_oidc_role}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.identityOidcRole.IdentityOidcRole.Initializer"></a>
 
@@ -45,7 +47,7 @@ identityOidcRole.IdentityOidcRole(
 | <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRole.Initializer.parameter.key">key</a></code> | <code>str</code> | A configured named key, the key must already exist. |
 | <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRole.Initializer.parameter.name">name</a></code> | <code>str</code> | Name of the role. |
 | <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRole.Initializer.parameter.clientId">client_id</a></code> | <code>str</code> | The value that will be included in the `aud` field of all the OIDC identity tokens issued by this role. |
-| <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRole.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#id IdentityOidcRole#id}. |
+| <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRole.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#id \| IdentityOidcRole#id}. |
 | <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRole.Initializer.parameter.namespace">namespace</a></code> | <code>str</code> | Target namespace. (requires Enterprise). |
 | <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRole.Initializer.parameter.template">template</a></code> | <code>str</code> | The template string to use for generating tokens. This may be in string-ified JSON or base64 format. |
 | <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRole.Initializer.parameter.ttl">ttl</a></code> | <code>typing.Union[int, float]</code> | TTL of the tokens generated against the role in number of seconds. |
@@ -118,7 +120,7 @@ Must be unique amongst siblings in the same scope
 
 A configured named key, the key must already exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#key IdentityOidcRole#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#key | IdentityOidcRole#key}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Name of the role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#name IdentityOidcRole#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#name | IdentityOidcRole#name}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The value that will be included in the `aud` field of all the OIDC identity tokens issued by this role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#client_id IdentityOidcRole#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#client_id | IdentityOidcRole#client_id}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#id IdentityOidcRole#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#id | IdentityOidcRole#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -159,7 +161,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#namespace IdentityOidcRole#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#namespace | IdentityOidcRole#namespace}
 
 ---
 
@@ -169,7 +171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The template string to use for generating tokens. This may be in string-ified JSON or base64 format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#template IdentityOidcRole#template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#template | IdentityOidcRole#template}
 
 ---
 
@@ -179,7 +181,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 TTL of the tokens generated against the role in number of seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#ttl IdentityOidcRole#ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#ttl | IdentityOidcRole#ttl}
 
 ---
 
@@ -750,7 +752,7 @@ The construct id used in the generated config for the IdentityOidcRole to import
 
 The id of the existing IdentityOidcRole that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1138,7 +1140,7 @@ identityOidcRole.IdentityOidcRoleConfig(
 | <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRoleConfig.property.key">key</a></code> | <code>str</code> | A configured named key, the key must already exist. |
 | <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRoleConfig.property.name">name</a></code> | <code>str</code> | Name of the role. |
 | <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRoleConfig.property.clientId">client_id</a></code> | <code>str</code> | The value that will be included in the `aud` field of all the OIDC identity tokens issued by this role. |
-| <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRoleConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#id IdentityOidcRole#id}. |
+| <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRoleConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#id \| IdentityOidcRole#id}. |
 | <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRoleConfig.property.namespace">namespace</a></code> | <code>str</code> | Target namespace. (requires Enterprise). |
 | <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRoleConfig.property.template">template</a></code> | <code>str</code> | The template string to use for generating tokens. This may be in string-ified JSON or base64 format. |
 | <code><a href="#@cdktn/provider-vault.identityOidcRole.IdentityOidcRoleConfig.property.ttl">ttl</a></code> | <code>typing.Union[int, float]</code> | TTL of the tokens generated against the role in number of seconds. |
@@ -1225,7 +1227,7 @@ key: str
 
 A configured named key, the key must already exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#key IdentityOidcRole#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#key | IdentityOidcRole#key}
 
 ---
 
@@ -1239,7 +1241,7 @@ name: str
 
 Name of the role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#name IdentityOidcRole#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#name | IdentityOidcRole#name}
 
 ---
 
@@ -1253,7 +1255,7 @@ client_id: str
 
 The value that will be included in the `aud` field of all the OIDC identity tokens issued by this role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#client_id IdentityOidcRole#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#client_id | IdentityOidcRole#client_id}
 
 ---
 
@@ -1265,7 +1267,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#id IdentityOidcRole#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#id | IdentityOidcRole#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1282,7 +1284,7 @@ namespace: str
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#namespace IdentityOidcRole#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#namespace | IdentityOidcRole#namespace}
 
 ---
 
@@ -1296,7 +1298,7 @@ template: str
 
 The template string to use for generating tokens. This may be in string-ified JSON or base64 format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#template IdentityOidcRole#template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#template | IdentityOidcRole#template}
 
 ---
 
@@ -1310,7 +1312,7 @@ ttl: typing.Union[int, float]
 
 TTL of the tokens generated against the role in number of seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#ttl IdentityOidcRole#ttl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/identity_oidc_role#ttl | IdentityOidcRole#ttl}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataVaultActivationFlags <a name="DataVaultActivationFlags" id="@cdktn/provider-vault.dataVaultActivationFlags.DataVaultActivationFlags"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/activation_flags vault_activation_flags}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/activation_flags | vault_activation_flags}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.dataVaultActivationFlags.DataVaultActivationFlags.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataVaultActivationFlags t
 
 The id of the existing DataVaultActivationFlags that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/activation_flags#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/data-sources/activation_flags#import | import section} in the documentation of this resource for the id to use
 
 ---
 

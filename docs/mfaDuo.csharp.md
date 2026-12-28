@@ -4,7 +4,9 @@
 
 ### MfaDuo <a name="MfaDuo" id="@cdktn/provider-vault.mfaDuo.MfaDuo"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo vault_mfa_duo}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo | vault_mfa_duo}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.mfaDuo.MfaDuo.Initializer"></a>
 
@@ -552,7 +554,7 @@ The construct id used in the generated config for the MfaDuo to import.
 
 The id of the existing MfaDuo that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -988,7 +990,7 @@ new MfaDuoConfig {
 | <code><a href="#@cdktn/provider-vault.mfaDuo.MfaDuoConfig.property.mountAccessor">MountAccessor</a></code> | <code>string</code> | The mount to tie this method to for use in automatic mappings. |
 | <code><a href="#@cdktn/provider-vault.mfaDuo.MfaDuoConfig.property.name">Name</a></code> | <code>string</code> | Name of the MFA method. |
 | <code><a href="#@cdktn/provider-vault.mfaDuo.MfaDuoConfig.property.secretKey">SecretKey</a></code> | <code>string</code> | Secret key for Duo. |
-| <code><a href="#@cdktn/provider-vault.mfaDuo.MfaDuoConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#id MfaDuo#id}. |
+| <code><a href="#@cdktn/provider-vault.mfaDuo.MfaDuoConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#id \| MfaDuo#id}. |
 | <code><a href="#@cdktn/provider-vault.mfaDuo.MfaDuoConfig.property.namespace">Namespace</a></code> | <code>string</code> | Target namespace. (requires Enterprise). |
 | <code><a href="#@cdktn/provider-vault.mfaDuo.MfaDuoConfig.property.pushInfo">PushInfo</a></code> | <code>string</code> | Push information for Duo. |
 | <code><a href="#@cdktn/provider-vault.mfaDuo.MfaDuoConfig.property.usernameFormat">UsernameFormat</a></code> | <code>string</code> | A format string for mapping Identity names to MFA method names. Values to substitute should be placed in `{{}}`. |
@@ -1075,7 +1077,7 @@ public string ApiHostname { get; set; }
 
 API hostname for Duo.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#api_hostname MfaDuo#api_hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#api_hostname | MfaDuo#api_hostname}
 
 ---
 
@@ -1089,7 +1091,7 @@ public string IntegrationKey { get; set; }
 
 Integration key for Duo.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#integration_key MfaDuo#integration_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#integration_key | MfaDuo#integration_key}
 
 ---
 
@@ -1105,7 +1107,7 @@ The mount to tie this method to for use in automatic mappings.
 
 The mapping will use the Name field of Aliases associated with this mount as the username in the mapping.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#mount_accessor MfaDuo#mount_accessor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#mount_accessor | MfaDuo#mount_accessor}
 
 ---
 
@@ -1119,7 +1121,7 @@ public string Name { get; set; }
 
 Name of the MFA method.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#name MfaDuo#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#name | MfaDuo#name}
 
 ---
 
@@ -1133,7 +1135,7 @@ public string SecretKey { get; set; }
 
 Secret key for Duo.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#secret_key MfaDuo#secret_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#secret_key | MfaDuo#secret_key}
 
 ---
 
@@ -1145,7 +1147,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#id MfaDuo#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#id | MfaDuo#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1162,7 +1164,7 @@ public string Namespace { get; set; }
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#namespace MfaDuo#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#namespace | MfaDuo#namespace}
 
 ---
 
@@ -1176,7 +1178,7 @@ public string PushInfo { get; set; }
 
 Push information for Duo.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#push_info MfaDuo#push_info}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#push_info | MfaDuo#push_info}
 
 ---
 
@@ -1190,7 +1192,7 @@ public string UsernameFormat { get; set; }
 
 A format string for mapping Identity names to MFA method names. Values to substitute should be placed in `{{}}`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#username_format MfaDuo#username_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/mfa_duo#username_format | MfaDuo#username_format}
 
 ---
 

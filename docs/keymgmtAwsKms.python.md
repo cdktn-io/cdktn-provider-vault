@@ -4,7 +4,9 @@
 
 ### KeymgmtAwsKms <a name="KeymgmtAwsKms" id="@cdktn/provider-vault.keymgmtAwsKms.KeymgmtAwsKms"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms vault_keymgmt_aws_kms}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms | vault_keymgmt_aws_kms}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.keymgmtAwsKms.KeymgmtAwsKms.Initializer"></a>
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 Refers to the name of an AWS region. Cannot be changed after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#key_collection KeymgmtAwsKms#key_collection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#key_collection | KeymgmtAwsKms#key_collection}
 
 ---
 
@@ -128,7 +130,7 @@ Path of the Key Management secrets engine mount.
 
 Must match the `path` of a `vault_mount` resource with `type = "keymgmt"`. Use `vault_mount.keymgmt.path` here.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#mount KeymgmtAwsKms#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#mount | KeymgmtAwsKms#mount}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the name of the AWS KMS provider. Cannot be changed after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#name KeymgmtAwsKms#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#name | KeymgmtAwsKms#name}
 
 ---
 
@@ -150,7 +152,7 @@ The credentials to use for authentication with AWS KMS.
 
 Supplying values for this parameter is optional, as credentials may also be specified as environment variables. Credentials provided to this parameter will take precedence over credentials provided via environment variables.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#credentials_wo KeymgmtAwsKms#credentials_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#credentials_wo | KeymgmtAwsKms#credentials_wo}
 
 ---
 
@@ -162,7 +164,7 @@ Version counter for the write-only `credentials_wo` field.
 
 Since write-only values are not stored in state, Terraform cannot detect when credentials change. Increment this value whenever you update `credentials_wo` to ensure the new credentials are sent to Vault.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#credentials_wo_version KeymgmtAwsKms#credentials_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#credentials_wo_version | KeymgmtAwsKms#credentials_wo_version}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#namespace KeymgmtAwsKms#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#namespace | KeymgmtAwsKms#namespace}
 
 ---
 
@@ -729,7 +731,7 @@ The construct id used in the generated config for the KeymgmtAwsKms to import.
 
 The id of the existing KeymgmtAwsKms that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1182,7 +1184,7 @@ key_collection: str
 
 Refers to the name of an AWS region. Cannot be changed after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#key_collection KeymgmtAwsKms#key_collection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#key_collection | KeymgmtAwsKms#key_collection}
 
 ---
 
@@ -1198,7 +1200,7 @@ Path of the Key Management secrets engine mount.
 
 Must match the `path` of a `vault_mount` resource with `type = "keymgmt"`. Use `vault_mount.keymgmt.path` here.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#mount KeymgmtAwsKms#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#mount | KeymgmtAwsKms#mount}
 
 ---
 
@@ -1212,7 +1214,7 @@ name: str
 
 Specifies the name of the AWS KMS provider. Cannot be changed after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#name KeymgmtAwsKms#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#name | KeymgmtAwsKms#name}
 
 ---
 
@@ -1228,7 +1230,7 @@ The credentials to use for authentication with AWS KMS.
 
 Supplying values for this parameter is optional, as credentials may also be specified as environment variables. Credentials provided to this parameter will take precedence over credentials provided via environment variables.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#credentials_wo KeymgmtAwsKms#credentials_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#credentials_wo | KeymgmtAwsKms#credentials_wo}
 
 ---
 
@@ -1244,7 +1246,7 @@ Version counter for the write-only `credentials_wo` field.
 
 Since write-only values are not stored in state, Terraform cannot detect when credentials change. Increment this value whenever you update `credentials_wo` to ensure the new credentials are sent to Vault.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#credentials_wo_version KeymgmtAwsKms#credentials_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#credentials_wo_version | KeymgmtAwsKms#credentials_wo_version}
 
 ---
 
@@ -1258,7 +1260,7 @@ namespace: str
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#namespace KeymgmtAwsKms#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/keymgmt_aws_kms#namespace | KeymgmtAwsKms#namespace}
 
 ---
 

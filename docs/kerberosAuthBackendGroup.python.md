@@ -4,7 +4,9 @@
 
 ### KerberosAuthBackendGroup <a name="KerberosAuthBackendGroup" id="@cdktn/provider-vault.kerberosAuthBackendGroup.KerberosAuthBackendGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group vault_kerberos_auth_backend_group}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group | vault_kerberos_auth_backend_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-vault.kerberosAuthBackendGroup.KerberosAuthBackendGroup.Initializer"></a>
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 Path where the Kerberos auth method is mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#mount KerberosAuthBackendGroup#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#mount | KerberosAuthBackendGroup#mount}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of the LDAP group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#name KerberosAuthBackendGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#name | KerberosAuthBackendGroup#name}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#namespace KerberosAuthBackendGroup#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#namespace | KerberosAuthBackendGroup#namespace}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Set of Vault policies to associate with this group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#policies KerberosAuthBackendGroup#policies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#policies | KerberosAuthBackendGroup#policies}
 
 ---
 
@@ -692,7 +694,7 @@ The construct id used in the generated config for the KerberosAuthBackendGroup t
 
 The id of the existing KerberosAuthBackendGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1095,7 +1097,7 @@ mount: str
 
 Path where the Kerberos auth method is mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#mount KerberosAuthBackendGroup#mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#mount | KerberosAuthBackendGroup#mount}
 
 ---
 
@@ -1109,7 +1111,7 @@ name: str
 
 The name of the LDAP group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#name KerberosAuthBackendGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#name | KerberosAuthBackendGroup#name}
 
 ---
 
@@ -1123,7 +1125,7 @@ namespace: str
 
 Target namespace. (requires Enterprise).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#namespace KerberosAuthBackendGroup#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#namespace | KerberosAuthBackendGroup#namespace}
 
 ---
 
@@ -1137,7 +1139,7 @@ policies: typing.List[str]
 
 Set of Vault policies to associate with this group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#policies KerberosAuthBackendGroup#policies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/vault/5.14.0/docs/resources/kerberos_auth_backend_group#policies | KerberosAuthBackendGroup#policies}
 
 ---
 
